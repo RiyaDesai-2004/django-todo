@@ -8,7 +8,7 @@ pipeline {
         // so it works no matter which Windows account Jenkins runs as
         DOCKER_HOST = "tcp://localhost:2375"
         // Full path to docker.exe, in case it's not in the service account's PATH
-        DOCKER_EXE = "\"C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe\""
+        DOCKER_EXE = "\"C:\\Users\\riyad\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe\""
     }
 
     stages {
